@@ -1,0 +1,58 @@
+{
+  "root": {
+    "nodeId": "gen-project-shell",
+    "kind": "project-shell",
+    "pageIds": ["page-index", "page-upload", "page-report", "page-recommendations"],
+    "output": "partials/project-shell.html",
+    "sharedRegions": ["header", "footer", "global-background", "brand-css-usage"],
+    "privateRegions": [],
+    "mutableSlots": ["activeNavItem"],
+    "status": "planned",
+    "children": [
+      {
+        "nodeId": "gen-page-index",
+        "kind": "page-leaf",
+        "pageIds": ["page-index"],
+        "output": "pages/index.html",
+        "sharedRegions": [],
+        "privateRegions": ["hero section", "features section", "how-it-works section", "cta section"],
+        "mutableSlots": ["activeNavItem"],
+        "status": "planned",
+        "children": []
+      },
+      {
+        "nodeId": "gen-page-upload",
+        "kind": "page-leaf",
+        "pageIds": ["page-upload"],
+        "output": "pages/upload.html",
+        "sharedRegions": [],
+        "privateRegions": ["upload hero", "photo upload zone", "upload guidelines", "start analysis cta"],
+        "mutableSlots": ["activeNavItem"],
+        "status": "planned",
+        "children": []
+      },
+      {
+        "nodeId": "gen-page-report",
+        "kind": "page-leaf",
+        "pageIds": ["page-report"],
+        "output": "pages/report.html",
+        "sharedRegions": [],
+        "privateRegions": ["report header", "skin type summary", "tone analysis charts", "undertone details", "key metrics"],
+        "mutableSlots": ["activeNavItem"],
+        "status": "planned",
+        "children": []
+      },
+      {
+        "nodeId": "gen-page-recommendations",
+        "kind": "page-leaf",
+        "pageIds": ["page-recommendations"],
+        "output": "pages/recommendations.html",
+        "sharedRegions": [],
+        "privateRegions": ["recs header", "cosmetics section", "clothing colors section", "crystal accessories section"],
+        "mutableSlots": ["activeNavItem"],
+        "status": "planned",
+        "children": []
+      }
+    ]
+  }
+}

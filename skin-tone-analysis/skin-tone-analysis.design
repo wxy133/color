@@ -1,0 +1,424 @@
+{
+  "data": [
+    {
+      "id": "page-index",
+      "title": "首页",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1751436000000,
+      "canvasData": {
+        "x": 420,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/index.html",
+        "interactions": [
+          {
+            "domId": "cta-upload",
+            "targetPageId": "page-upload",
+            "transitionLabel": "开始分析"
+          },
+          {
+            "domId": "tab-upload",
+            "targetPageId": "page-upload",
+            "hideEdge": true,
+            "transitionLabel": "分析"
+          },
+          {
+            "domId": "tab-report",
+            "targetPageId": "page-report",
+            "hideEdge": true,
+            "transitionLabel": "报告"
+          },
+          {
+            "domId": "tab-recommendations",
+            "targetPageId": "page-recommendations",
+            "hideEdge": true,
+            "transitionLabel": "推荐"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-upload",
+      "title": "上传分析",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1751436000000,
+      "canvasData": {
+        "x": 840,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/upload.html",
+        "interactions": [
+          {
+            "domId": "cta-report",
+            "targetPageId": "page-report",
+            "transitionLabel": "开始AI分析"
+          },
+          {
+            "domId": "tab-index",
+            "targetPageId": "page-index",
+            "hideEdge": true,
+            "transitionLabel": "首页"
+          },
+          {
+            "domId": "tab-report",
+            "targetPageId": "page-report",
+            "hideEdge": true,
+            "transitionLabel": "报告"
+          },
+          {
+            "domId": "tab-recommendations",
+            "targetPageId": "page-recommendations",
+            "hideEdge": true,
+            "transitionLabel": "推荐"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-report",
+      "title": "分析报告",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1751436000000,
+      "canvasData": {
+        "x": 1260,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/report.html",
+        "interactions": [
+          {
+            "domId": "cta-recommendations",
+            "targetPageId": "page-recommendations",
+            "transitionLabel": "查看个性推荐"
+          },
+          {
+            "domId": "tab-index",
+            "targetPageId": "page-index",
+            "hideEdge": true,
+            "transitionLabel": "首页"
+          },
+          {
+            "domId": "tab-upload",
+            "targetPageId": "page-upload",
+            "hideEdge": true,
+            "transitionLabel": "分析"
+          },
+          {
+            "domId": "tab-recommendations",
+            "targetPageId": "page-recommendations",
+            "hideEdge": true,
+            "transitionLabel": "推荐"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-recommendations",
+      "title": "个性推荐",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1751436000000,
+      "canvasData": {
+        "x": 1680,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/recommendations.html",
+        "interactions": [
+          {
+            "domId": "tab-index",
+            "targetPageId": "page-index",
+            "hideEdge": true,
+            "transitionLabel": "首页"
+          },
+          {
+            "domId": "tab-upload",
+            "targetPageId": "page-upload",
+            "hideEdge": true,
+            "transitionLabel": "分析"
+          },
+          {
+            "domId": "tab-report",
+            "targetPageId": "page-report",
+            "hideEdge": true,
+            "transitionLabel": "报告"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-index-v2",
+      "title": "首页 v2 (含饼图)",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1751436100000,
+      "canvasData": {
+        "x": 0,
+        "y": 1067,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/index-v2.html",
+        "interactions": [
+          {
+            "domId": "cta-upload",
+            "targetPageId": "page-upload",
+            "transitionLabel": "开始分析"
+          },
+          {
+            "domId": "pie-type-1",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮春 Bright Spring"
+          },
+          {
+            "domId": "pie-type-2",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "暖春 Warm Spring"
+          },
+          {
+            "domId": "pie-type-3",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "柔春 Soft Spring"
+          },
+          {
+            "domId": "pie-type-4",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮夏 Bright Summer"
+          },
+          {
+            "domId": "pie-type-5",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "冷夏 Cool Summer"
+          },
+          {
+            "domId": "pie-type-6",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "柔夏 Soft Summer"
+          },
+          {
+            "domId": "pie-type-7",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮秋 Bright Autumn"
+          },
+          {
+            "domId": "pie-type-8",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "暖秋 Warm Autumn"
+          },
+          {
+            "domId": "pie-type-9",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "柔秋 Soft Autumn"
+          },
+          {
+            "domId": "pie-type-10",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮冬 Bright Winter"
+          },
+          {
+            "domId": "pie-type-11",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "冷冬 Cool Winter"
+          },
+          {
+            "domId": "pie-type-12",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "深冬 Deep Winter"
+          },
+          {
+            "domId": "tab-upload",
+            "targetPageId": "page-upload",
+            "hideEdge": true,
+            "transitionLabel": "分析"
+          },
+          {
+            "domId": "tab-report",
+            "targetPageId": "page-report",
+            "hideEdge": true,
+            "transitionLabel": "报告"
+          },
+          {
+            "domId": "tab-recommendations",
+            "targetPageId": "page-recommendations",
+            "hideEdge": true,
+            "transitionLabel": "推荐"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-skin-type-detail",
+      "title": "色型详情",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1751436200000,
+      "canvasData": {
+        "x": 420,
+        "y": 781,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/skin-type-detail.html",
+        "interactions": [
+          {
+            "domId": "back-to-index",
+            "targetPageId": "page-index-v2",
+            "hideEdge": true,
+            "transitionLabel": "返回首页"
+          },
+          {
+            "domId": "cta-upload",
+            "targetPageId": "page-upload",
+            "transitionLabel": "上传照片测色型"
+          },
+          {
+            "domId": "tab-index",
+            "targetPageId": "page-index",
+            "hideEdge": true,
+            "transitionLabel": "首页"
+          },
+          {
+            "domId": "tab-upload",
+            "targetPageId": "page-upload",
+            "hideEdge": true,
+            "transitionLabel": "分析"
+          },
+          {
+            "domId": "tab-report",
+            "targetPageId": "page-report",
+            "hideEdge": true,
+            "transitionLabel": "报告"
+          },
+          {
+            "domId": "tab-recommendations",
+            "targetPageId": "page-recommendations",
+            "hideEdge": true,
+            "transitionLabel": "推荐"
+          }
+        ]
+      }
+    },
+    {
+      "id": "page-index-v3",
+      "title": "首页 v3 (3D 饼图)",
+      "type": "page",
+      "version": 1,
+      "createdAt": 1751436300000,
+      "canvasData": {
+        "x": 0,
+        "y": 0,
+        "group": 0
+      },
+      "devMetadata": {
+        "htmlSrc": "pages/index-v3.html",
+        "interactions": [
+          {
+            "domId": "cta-upload",
+            "targetPageId": "page-upload",
+            "transitionLabel": "开始分析"
+          },
+          {
+            "domId": "pie-type-1",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮春 Bright Spring"
+          },
+          {
+            "domId": "pie-type-2",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "暖春 Warm Spring"
+          },
+          {
+            "domId": "pie-type-3",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "柔春 Soft Spring"
+          },
+          {
+            "domId": "pie-type-4",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮夏 Bright Summer"
+          },
+          {
+            "domId": "pie-type-5",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "冷夏 Cool Summer"
+          },
+          {
+            "domId": "pie-type-6",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "柔夏 Soft Summer"
+          },
+          {
+            "domId": "pie-type-7",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮秋 Bright Autumn"
+          },
+          {
+            "domId": "pie-type-8",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "暖秋 Warm Autumn"
+          },
+          {
+            "domId": "pie-type-9",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "柔秋 Soft Autumn"
+          },
+          {
+            "domId": "pie-type-10",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "亮冬 Bright Winter"
+          },
+          {
+            "domId": "pie-type-11",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "冷冬 Cool Winter"
+          },
+          {
+            "domId": "pie-type-12",
+            "targetPageId": "page-skin-type-detail",
+            "transitionLabel": "深冬 Deep Winter"
+          },
+          {
+            "domId": "tab-upload",
+            "targetPageId": "page-upload",
+            "hideEdge": true,
+            "transitionLabel": "分析"
+          },
+          {
+            "domId": "tab-report",
+            "targetPageId": "page-report",
+            "hideEdge": true,
+            "transitionLabel": "报告"
+          },
+          {
+            "domId": "tab-recommendations",
+            "targetPageId": "page-recommendations",
+            "hideEdge": true,
+            "transitionLabel": "推荐"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "autoLayout": true,
+    "deviceType": "mobile",
+    "projectName": "肤色鉴别平台",
+    "designLibrary": {
+      "name": "苹果",
+      "id": "dl_builtin_apple",
+      "version": null,
+      "scope": "built-in-global",
+      "path": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple",
+      "versionSource": null
+    }
+  }
+}

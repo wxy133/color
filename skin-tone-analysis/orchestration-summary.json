@@ -1,0 +1,312 @@
+{
+  "project": {
+    "name": "肤色鉴别平台",
+    "path": "d:\\skin-tone-analysis\\skin-tone-analysis",
+    "operation": "create",
+    "deviceType": "mobile",
+    "language": "zh-CN",
+    "dashboardMode": false,
+    "replicationMode": null,
+    "sourceUrl": null,
+    "visualSpecExcerpt": null,
+    "styleDefinitionBrief": "AI skin tone analysis platform — restrained Apple-inspired aesthetic, cool blue accent on neutral grounds, DM Sans typography, soft rounded cards, generous whitespace, premium beauty-tech feel",
+    "designRead": "beauty-tech landing / image-conscious consumers / calm premium trust / medium-low density / avoid purple neon and glossy cosmetic cliches",
+    "designDials": {
+      "layoutVariance": 3,
+      "motionIntensity": 2,
+      "visualDensity": 3
+    },
+    "sharedProjectShellContract": {
+      "navigationShell": "Bottom Tab Bar: 4 tabs (首页, 分析, 报告, 推荐) with icons, top status bar, safe-area blur, on Silver Mist background. No desktop top nav — use mobile bottom tab navigation pattern",
+      "primaryColorSystem": "Pinguo Blue #007AFF as primary accent, Space Black #0a0a0a for text, Silver Mist #f5f5f7 for backgrounds",
+      "typographySystem": "DM Sans for all interface and editorial copy, JetBrains Mono for data/spec values. Hero 72-96px/600/-0.04em/0.92, body 14-16px/400/1.55",
+      "radiusScale": "Global 19.2px (1.2rem), pill-shaped buttons, softly rounded cards",
+      "surfaceDepthModel": "Border-first cards (1px), whisper-light shadows at rest, stronger elevation only on hover/overlay",
+      "ctaStyle": "Capsule pill buttons, brand blue primary, transparent/light secondary",
+      "alignmentRules": "Full-width mobile cards with 16px horizontal padding, centered hero text, 4-col mobile grid, 44pt minimum touch targets, 48pt bottom tab bar + safe area"
+    },
+    "generationTree": {
+      "root": {
+        "nodeId": "gen-project-shell",
+        "kind": "project-shell",
+        "pageIds": ["page-index", "page-upload", "page-report", "page-recommendations"],
+        "output": "partials/project-shell.html",
+        "sharedRegions": ["header", "footer", "global-background", "brand-css-usage"],
+        "privateRegions": [],
+        "mutableSlots": ["activeNavItem"],
+        "status": "planned",
+        "children": [
+          {
+            "nodeId": "gen-page-index",
+            "kind": "page-leaf",
+            "pageIds": ["page-index"],
+            "output": "pages/index.html",
+            "sharedRegions": [],
+            "privateRegions": ["hero section", "features section", "how-it-works section", "cta section"],
+            "mutableSlots": ["activeNavItem"],
+            "status": "planned",
+            "children": []
+          },
+          {
+            "nodeId": "gen-page-upload",
+            "kind": "page-leaf",
+            "pageIds": ["page-upload"],
+            "output": "pages/upload.html",
+            "sharedRegions": [],
+            "privateRegions": ["upload hero", "photo upload zone", "upload guidelines", "start analysis cta"],
+            "mutableSlots": ["activeNavItem"],
+            "status": "planned",
+            "children": []
+          },
+          {
+            "nodeId": "gen-page-report",
+            "kind": "page-leaf",
+            "pageIds": ["page-report"],
+            "output": "pages/report.html",
+            "sharedRegions": [],
+            "privateRegions": ["report header", "skin type summary", "tone analysis charts", "undertone details", "key metrics"],
+            "mutableSlots": ["activeNavItem"],
+            "status": "planned",
+            "children": []
+          },
+          {
+            "nodeId": "gen-page-recommendations",
+            "kind": "page-leaf",
+            "pageIds": ["page-recommendations"],
+            "output": "pages/recommendations.html",
+            "sharedRegions": [],
+            "privateRegions": ["recs header", "cosmetics section", "clothing colors section", "crystal accessories section"],
+            "mutableSlots": ["activeNavItem"],
+            "status": "planned",
+            "children": []
+          }
+        ]
+      }
+    }
+  },
+  "designSource": {
+    "operatingMode": "library-bound",
+    "libraryIdentity": {
+      "name": "苹果",
+      "id": "dl_builtin_apple",
+      "version": null,
+      "scope": "built-in-global",
+      "path": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple",
+      "versionSource": null
+    },
+    "libraryPath": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple",
+    "cssFilePath": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\colors_and_type.css",
+    "brandPrefix": "brand",
+    "themeMode": "light",
+    "designDecisionSummary": "Pinguo Blue #007AFF primary, Space Black #0a0a0a text, Silver Mist #f5f5f7 background, DM Sans typography, 1.2rem global radius, whisper-light shadows, pill buttons, generous whitespace, editorial commerce voice",
+    "componentContractKind": "legacy-json",
+    "forbiddenInventedComponents": [],
+    "allowedComponents": ["button", "card", "input", "navigation", "product-grid", "comparison-table"],
+    "styleConstraints": {
+      "radiusMax": 19.2,
+      "spacingBase": 3.84,
+      "fontSizeBody": 16,
+      "fontSizeMin": 12,
+      "controlHeightDefault": 36,
+      "controlHeightLarge": 44
+    },
+    "productContext": {
+      "kitType": "app",
+      "productType": "consumer imaging product ecosystem"
+    },
+    "actualTokenNameReference": [
+      {"semanticPurpose": "Primary brand accent", "tokenName": "--brand-500"},
+      {"semanticPurpose": "Primary text color", "tokenName": "--text-800"},
+      {"semanticPurpose": "Secondary text color", "tokenName": "--text-500"},
+      {"semanticPurpose": "Primary background", "tokenName": "--background-50"},
+      {"semanticPurpose": "Secondary background", "tokenName": "--background-200"},
+      {"semanticPurpose": "Card/surface border", "tokenName": "--background-300"},
+      {"semanticPurpose": "Primary icon color", "tokenName": "--icon-600"},
+      {"semanticPurpose": "Success state", "tokenName": "--state-success"},
+      {"semanticPurpose": "Error state", "tokenName": "--state-error"}
+    ],
+    "iconAssets": {
+      "source": "assets/icons",
+      "projectIconDir": "assets/icons/dl-builtin-apple",
+      "libraryKey": "dl-builtin-apple",
+      "renderMethod": "css-mask",
+      "pathTemplate": "../assets/icons/dl-builtin-apple/{name}.svg",
+      "availableNames": ["arrow-down","arrow-left","arrow-right","arrow-up","box","check","chevron-down","chevron-left","chevron-right","chevron-up","chevrons-down-up","chevrons-up-down","circle-alert","circle-check","circle-minus","circle-pause","circle-play","circle-plus","circle-question-mark","external-link","file","folder-open","folder","funnel","grip","heart","house","mail","map-pin","message-circle-more","mouse-pointer-click","pen-line","send-horizontal","star","tag","thumbs-down","thumbs-up","trash-2","triangle-alert","user"],
+      "totalCount": 42,
+      "coloringRule": "currentColor by default; override with Library token when needed"
+    }
+  },
+  "pages": [
+    {
+      "nodeId": "page-index",
+      "slug": "index",
+      "title": "首页",
+      "htmlSrc": "pages/index.html",
+      "pageIndex": 1,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "showcase",
+      "businessScenario": "Landing page for AI skin tone analysis service — introduce the platform, explain how it works, and drive users to upload photos",
+      "visualNorthStar": "Clean, spacious beauty-tech landing with a confident hero showing skin analysis concept, calm editorial tone, and a single clear CTA driving to upload",
+      "compositionPattern": "Hero-with-sidebar-details — large centered hero with supporting feature cards below, generous section spacing",
+      "continuityAnchors": ["pill CTA buttons", "border-first card style", "centered hero layout", "editorial headline treatment"],
+      "libraryRestraintMode": false,
+      "uiKitPath": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\ui_kits\\website\\index.html",
+      "componentPlan": [
+        {"slug": "navigation", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\navigation.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-navigation.html"},
+        {"slug": "button", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\button.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-button.html"},
+        {"slug": "card", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\card.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-card.html"}
+      ],
+      "imagePlan": ["hero-main.jpg"],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": [],
+      "generationNodeId": "gen-page-index",
+      "generationPath": ["gen-project-shell"],
+      "inheritedFragments": ["partials/project-shell.html"],
+      "privateRegions": ["hero section", "features section", "how-it-works section", "cta section"],
+      "mutableSlots": ["activeNavItem"]
+    },
+    {
+      "nodeId": "page-upload",
+      "slug": "upload",
+      "title": "上传分析",
+      "htmlSrc": "pages/upload.html",
+      "pageIndex": 2,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "task-driven",
+      "businessScenario": "Photo upload page — users upload 3-5 bare-face photos for AI skin tone analysis, with clear guidelines",
+      "visualNorthStar": "Task-focused upload interface with a prominent drop zone, numbered photo slots showing upload progress, and clear photo guidelines",
+      "compositionPattern": "Centered-form-with-context — upload zone centered, guidelines alongside or below, progress indicators inline",
+      "continuityAnchors": ["pill CTA buttons", "border-first card style", "rounded upload zone", "numbered slot indicators"],
+      "libraryRestraintMode": false,
+      "uiKitPath": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\ui_kits\\website\\index.html",
+      "componentPlan": [
+        {"slug": "navigation", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\navigation.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-navigation.html"},
+        {"slug": "button", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\button.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-button.html"},
+        {"slug": "card", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\card.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-card.html"},
+        {"slug": "input", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\input.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-input.html"}
+      ],
+      "imagePlan": [],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": ["upload zone visual design needs to feel inviting"],
+      "generationNodeId": "gen-page-upload",
+      "generationPath": ["gen-project-shell"],
+      "inheritedFragments": ["partials/project-shell.html"],
+      "privateRegions": ["upload hero", "photo upload zone", "upload guidelines", "start analysis cta"],
+      "mutableSlots": ["activeNavItem"]
+    },
+    {
+      "nodeId": "page-report",
+      "slug": "report",
+      "title": "分析报告",
+      "htmlSrc": "pages/report.html",
+      "pageIndex": 3,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "information-dense",
+      "businessScenario": "Skin analysis results page — shows skin type classification, tone metrics, undertone analysis with data-driven visual presentation",
+      "visualNorthStar": "Data-rich but calm report page with a prominent skin type badge, warm-cool undertone spectrum, and structured metric cards — scientific yet approachable",
+      "compositionPattern": "Dashboard-hero-with-detail-cards — top summary badge + metrics, followed by detailed analysis sections with structured data",
+      "continuityAnchors": ["pill CTA buttons", "border-first card style", "metric card grid", "JetBrains Mono for data values"],
+      "libraryRestraintMode": false,
+      "uiKitPath": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\ui_kits\\website\\index.html",
+      "componentPlan": [
+        {"slug": "navigation", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\navigation.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-navigation.html"},
+        {"slug": "button", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\button.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-button.html"},
+        {"slug": "card", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\card.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-card.html"}
+      ],
+      "imagePlan": [],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": ["data presentation must feel approachable, not clinical"],
+      "generationNodeId": "gen-page-report",
+      "generationPath": ["gen-project-shell"],
+      "inheritedFragments": ["partials/project-shell.html"],
+      "privateRegions": ["report header", "skin type summary", "tone analysis charts", "undertone details", "key metrics"],
+      "mutableSlots": ["activeNavItem"]
+    },
+    {
+      "nodeId": "page-recommendations",
+      "slug": "recommendations",
+      "title": "个性推荐",
+      "htmlSrc": "pages/recommendations.html",
+      "pageIndex": 4,
+      "stateGroupId": null,
+      "stateRole": null,
+      "baseStatePageId": null,
+      "sharedShellContract": [],
+      "mutableRegions": [],
+      "derivedFromHtmlSrc": null,
+      "derivationType": "original",
+      "sourcePageId": null,
+      "sourceHtmlSrc": null,
+      "pageType": "showcase",
+      "businessScenario": "Personalized recommendations — cosmetics, clothing color palettes, fabric suggestions, and crystal accessories based on skin analysis",
+      "visualNorthStar": "Product-grid showcase with curated cosmetics, warm/cool color palettes, fabric swatches, and crystal accessories — editorial merchandising feel",
+      "compositionPattern": "Merchandising-matrix — category tabbed sections with product/recommendation cards in a grid, each with color swatches or product thumbnails",
+      "continuityAnchors": ["pill CTA buttons", "border-first card style", "product grid layout", "editorial section labels"],
+      "libraryRestraintMode": false,
+      "uiKitPath": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\ui_kits\\website\\index.html",
+      "componentPlan": [
+        {"slug": "navigation", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\navigation.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-navigation.html"},
+        {"slug": "button", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\button.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-button.html"},
+        {"slug": "card", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\card.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-card.html"},
+        {"slug": "product-grid", "contractKind": "legacy-json", "contractFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\components\\product-grid.json", "previewFile": "c:\\Users\\admin\\.trae-cn\\design_libraries\\dl_builtin_apple\\preview\\component-product-grid.html"}
+      ],
+      "imagePlan": [],
+      "chartsRequired": false,
+      "miniProgramStyle": false,
+      "qualityRisks": [],
+      "generationNodeId": "gen-page-recommendations",
+      "generationPath": ["gen-project-shell"],
+      "inheritedFragments": ["partials/project-shell.html"],
+      "privateRegions": ["recs header", "cosmetics section", "clothing colors section", "crystal accessories section"],
+      "mutableSlots": ["activeNavItem"]
+    }
+  ],
+  "assets": [
+    {
+      "filename": "hero-main.jpg",
+      "role": "critical-hero",
+      "owningPage": "index",
+      "semanticDescription": "Abstract beauty-tech hero visual showing skin analysis concept with soft neutral tones",
+      "status": "planned"
+    }
+  ],
+  "wiringPlan": [
+    {"sourceNodeId": "page-index", "domId": "cta-upload", "targetPageId": "page-upload"},
+    {"sourceNodeId": "page-upload", "domId": "cta-report", "targetPageId": "page-report"},
+    {"sourceNodeId": "page-report", "domId": "cta-recommendations", "targetPageId": "page-recommendations"}
+  ],
+  "hiddenInteractionPlan": [
+    {"sourceNodeId": "page-upload", "domId": "nav-index", "targetPageId": "page-index", "hideEdge": true, "reason": "global nav home"},
+    {"sourceNodeId": "page-report", "domId": "nav-index", "targetPageId": "page-index", "hideEdge": true, "reason": "global nav home"},
+    {"sourceNodeId": "page-recommendations", "domId": "nav-index", "targetPageId": "page-index", "hideEdge": true, "reason": "global nav home"},
+    {"sourceNodeId": "page-report", "domId": "back-upload", "targetPageId": "page-upload", "hideEdge": true, "reason": "back to upload"},
+    {"sourceNodeId": "page-recommendations", "domId": "back-report", "targetPageId": "page-report", "hideEdge": true, "reason": "back to report"}
+  ]
+}

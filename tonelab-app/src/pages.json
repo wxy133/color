@@ -1,0 +1,28 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "ToneLab", "navigationStyle": "custom" } },
+    { "path": "pages/upload/upload", "style": { "navigationBarTitleText": "上传分析", "navigationStyle": "custom" } },
+    { "path": "pages/report/report", "style": { "navigationBarTitleText": "分析报告", "navigationStyle": "custom" } },
+    { "path": "pages/recommendations/recommendations", "style": { "navigationBarTitleText": "个性推荐", "navigationStyle": "custom" } },
+    { "path": "pages/skin-type-detail/skin-type-detail", "style": { "navigationBarTitleText": "色型详情", "navigationStyle": "custom" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "ToneLab",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f5f7",
+    "navigationStyle": "custom"
+  },
+  "tabBar": {
+    "color": "#8e8e93",
+    "selectedColor": "#007aff",
+    "borderStyle": "white",
+    "backgroundColor": "#ffffff",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页", "iconPath": "static/tab/home.png", "selectedIconPath": "static/tab/home-active.png" },
+      { "pagePath": "pages/upload/upload", "text": "分析", "iconPath": "static/tab/camera.png", "selectedIconPath": "static/tab/camera-active.png" },
+      { "pagePath": "pages/report/report", "text": "报告", "iconPath": "static/tab/chart.png", "selectedIconPath": "static/tab/chart-active.png" },
+      { "pagePath": "pages/recommendations/recommendations", "text": "推荐", "iconPath": "static/tab/heart.png", "selectedIconPath": "static/tab/heart-active.png" }
+    ]
+  }
+}

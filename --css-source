@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untitled</title>
+    <style id="theme-vars">
+<!DOCTYPE html>
+<html lang="zh-CN" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <title>ToneLab</title>
+</head>
+<body class="font-sans antialiased overflow-x-hidden" style="max-width:100%;background:var(--background);color:var(--foreground)">
+
+    <!-- ============================== STATUS BAR SPACER ============================== -->
+    <div class="h-11 shrink-0" aria-hidden="true" style="background:transparent"></div>
+
+    <!-- ============================== TOP BAR ============================== -->
+    <header class="sticky top-0 z-30 w-full" style="backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:color-mix(in srgb,var(--background-50) 85%,transparent);border-bottom:1px solid var(--background-300)">
+        <div class="flex items-center justify-center" style="height:44px;padding:0 16px">
+            <h1 class="text-center truncate" style="font-size:17px;font-weight:600;letter-spacing:-0.02em;color:var(--text-800)">ToneLab</h1>
+        </div>
+    </header>
+
+    <!-- ============================== MAIN CONTENT AREA ============================== -->
+    <main id="main-content" style="padding-top:0;padding-left:0;padding-right:0;padding-bottom:calc(80px + env(safe-area-inset-bottom, 0px))">
+
+        <!-- ========== 1. HERO BANNER: skin-tone spectrum gradient ========== -->
+        <section style="margin:0;padding:0 16px 32px;background:linear-gradient(180deg, #FDDCBD 0%, #E8D5F0 40%, #B8D4FF 100%);padding-top:32px;padding-bottom:40px">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px">
+                <span style="font-size:36px;font-weight:700;letter-spacing:-0.03em;color:var(--text-800);text-wrap:balance;line-height:1.1">ToneLab</span>
+                <h2 style="margin:0;font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-0.015em;color:var(--text-800);text-wrap:balance">发现你的专属色彩密码</h2>
+                <p style="margin:0;font-size:15px;line-height:1.55;color:var(--text-600)">AI 智能肤色分析，定制美丽方案</p>
+                <a class="btn btn-primary btn-lg" data-dom-id="cta-upload" href="#" style="margin-top:8px;text-decoration:none;border-radius:999px;padding:0 32px;width:100%;max-width:320px">开始分析</a>
+                <p style="margin:4px 0 0;font-size:12px;color:var(--text-500)">12,000+ 用户已完成分析</p>
+            </div>
+        </section>
+
+        <!-- ========== 2. FEATURED SECTION ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    核心功能
+                </h3>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:12px;padding:0 16px">
+                <!-- Feature Card 1 -->
+                <article style="display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:calc(var(--radius)*.6);background:var(--brand-50);color:var(--primary);flex-shrink:0">
+                        <i data-lucide="scan-face" style="width:22px;height:22px"></i>
+                    </div>
+                    <div style="flex:1;min-width:0">
+                        <h4 style="margin:0 0 4px;font-size:16px;font-weight:600;line-height:1.3;color:var(--text-800)">AI 智能分析</h4>
+                        <p style="margin:0;font-size:14px;line-height:1.5;color:var(--text-400)">上传素颜照，深度学习精准识别肤色类型与色调</p>
+                    </div>
+                </article>
+                <!-- Feature Card 2 -->
+                <article style="display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:calc(var(--radius)*.6);background:var(--brand-50);color:var(--primary);flex-shrink:0">
+                        <i data-lucide="palette" style="width:22px;height:22px"></i>
+                    </div>
+                    <div style="flex:1;min-width:0">
+                        <h4 style="margin:0 0 4px;font-size:16px;font-weight:600;line-height:1.3;color:var(--text-800)">个性化推荐</h4>
+                        <p style="margin:0;font-size:14px;line-height:1.5;color:var(--text-400)">化妆品、衣物颜色、水晶配饰，量身定制</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 3. HOW IT WORKS: 3 horizontal steps ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    使用流程
+                </h3>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 16px">
+                <!-- Step 1 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">1</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">上传照片</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">3-5 张素颜照</p>
+                </article>
+                <!-- Step 2 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">2</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">AI 分析</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">深度肤色识别</p>
+                </article>
+                <!-- Step 3 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">3</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">获取方案</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">个性化推荐</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 3.5. KFP-KCI 12-TYPE PIE CHART SECTION (NEW) ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 4px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    KFP-KCI 韩式 12 分型
+                </h3>
+                <p style="margin:0 0 16px;font-size:13px;line-height:1.5;color:var(--text-400);padding-left:11px">点击色型了解详细特征与推荐</p>
+            </div>
+
+            <!-- Donut Chart Container -->
+            <div style="display:flex;flex-direction:column;align-items:center;padding:0 16px">
+
+                <div style="position:relative;width:100%;max-width:280px;aspect-ratio:1/1">
+
+                    <!-- Donut Ring -->
+                    <div style="position:absolute;inset:0;border-radius:50%;background:conic-gradient(
+  var(--chart-1) 0deg 30deg,
+  var(--chart-2) 30deg 60deg,
+  var(--chart-3) 60deg 90deg,
+  var(--chart-4) 90deg 120deg,
+  var(--chart-5) 120deg 150deg,
+  var(--brand-500) 150deg 180deg,
+  var(--brand-600) 180deg 210deg,
+  var(--brand-700) 210deg 240deg,
+  var(--brand-800) 240deg 270deg,
+  var(--state-error) 270deg 300deg,
+  var(--brand-300) 300deg 330deg,
+  var(--brand-900) 330deg 360deg
+)"></div>
+
+                    <!-- Inner Circle (donut hole) -->
+                    <div style="position:absolute;top:20%;left:20%;width:60%;height:60%;border-radius:50%;background:var(--background-50);display:flex;flex-direction:column;align-items:center;justify-content:center">
+                        <span style="font-size:36px;font-weight:700;line-height:1;color:var(--text-800)">12</span>
+                        <span style="font-size:13px;font-weight:500;line-height:1;color:var(--text-400);margin-top:2px">色型</span>
+                    </div>
+
+                    <!-- 12 Clickable Sector Links -->
+                    <!-- Sector 1: 亮春 Bright Spring 0-30deg -->
+                    <a data-dom-id="pie-type-1" href="#" aria-label="亮春 Bright Spring" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(0deg)"></a>
+                    <!-- Sector 2: 暖春 Warm Spring 30-60deg -->
+                    <a data-dom-id="pie-type-2" href="#" aria-label="暖春 Warm Spring" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(30deg)"></a>
+                    <!-- Sector 3: 柔春 Soft Spring 60-90deg -->
+                    <a data-dom-id="pie-type-3" href="#" aria-label="柔春 Soft Spring" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(60deg)"></a>
+                    <!-- Sector 4: 亮夏 Bright Summer 90-120deg -->
+                    <a data-dom-id="pie-type-4" href="#" aria-label="亮夏 Bright Summer" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(90deg)"></a>
+                    <!-- Sector 5: 冷夏 Cool Summer 120-150deg -->
+                    <a data-dom-id="pie-type-5" href="#" aria-label="冷夏 Cool Summer" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(120deg)"></a>
+                    <!-- Sector 6: 柔夏 Soft Summer 150-180deg -->
+                    <a data-dom-id="pie-type-6" href="#" aria-label="柔夏 Soft Summer" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(150deg)"></a>
+                    <!-- Sector 7: 亮秋 Bright Autumn 180-210deg -->
+                    <a data-dom-id="pie-type-7" href="#" aria-label="亮秋 Bright Autumn" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(180deg)"></a>
+                    <!-- Sector 8: 暖秋 Warm Autumn 210-240deg -->
+                    <a data-dom-id="pie-type-8" href="#" aria-label="暖秋 Warm Autumn" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(210deg)"></a>
+                    <!-- Sector 9: 柔秋 Soft Autumn 240-270deg -->
+                    <a data-dom-id="pie-type-9" href="#" aria-label="柔秋 Soft Autumn" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(240deg)"></a>
+                    <!-- Sector 10: 亮冬 Bright Winter 270-300deg -->
+                    <a data-dom-id="pie-type-10" href="#" aria-label="亮冬 Bright Winter" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(270deg)"></a>
+                    <!-- Sector 11: 冷冬 Cool Winter 300-330deg -->
+                    <a data-dom-id="pie-type-11" href="#" aria-label="冷冬 Cool Winter" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(300deg)"></a>
+                    <!-- Sector 12: 深冬 Deep Winter 330-360deg -->
+                    <a data-dom-id="pie-type-12" href="#" aria-label="深冬 Deep Winter" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(330deg)"></a>
+
+                </div>
+
+                <!-- Legend: 3-column grid, 4 rows x 3 columns -->
+                <div style="width:100%;max-width:280px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px;margin-top:20px">
+
+                    <!-- Row 1: Spring -->
+                    <a data-dom-id="pie-type-1" href="#" aria-label="亮春 Bright Spring" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-1);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮春</span>
+                    </a>
+                    <a data-dom-id="pie-type-2" href="#" aria-label="暖春 Warm Spring" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-2);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">暖春</span>
+                    </a>
+                    <a data-dom-id="pie-type-3" href="#" aria-label="柔春 Soft Spring" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-3);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">柔春</span>
+                    </a>
+
+                    <!-- Row 2: Summer -->
+                    <a data-dom-id="pie-type-4" href="#" aria-label="亮夏 Bright Summer" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-4);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮夏</span>
+                    </a>
+                    <a data-dom-id="pie-type-5" href="#" aria-label="冷夏 Cool Summer" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-5);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">冷夏</span>
+                    </a>
+                    <a data-dom-id="pie-type-6" href="#" aria-label="柔夏 Soft Summer" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-500);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">柔夏</span>
+                    </a>
+
+                    <!-- Row 3: Autumn -->
+                    <a data-dom-id="pie-type-7" href="#" aria-label="亮秋 Bright Autumn" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-600);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮秋</span>
+                    </a>
+                    <a data-dom-id="pie-type-8" href="#" aria-label="暖秋 Warm Autumn" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-700);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">暖秋</span>
+                    </a>
+                    <a data-dom-id="pie-type-9" href="#" aria-label="柔秋 Soft Autumn" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-800);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">柔秋</span>
+                    </a>
+
+                    <!-- Row 4: Winter -->
+                    <a data-dom-id="pie-type-10" href="#" aria-label="亮冬 Bright Winter" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--state-error);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮冬</span>
+                    </a>
+                    <a data-dom-id="pie-type-11" href="#" aria-label="冷冬 Cool Winter" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-300);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">冷冬</span>
+                    </a>
+                    <a data-dom-id="pie-type-12" href="#" aria-label="深冬 Deep Winter" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-900);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">深冬</span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 4. CTA BANNER ========== -->
+        <section style="padding:24px 16px 32px">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:28px 20px;border-radius:var(--radius);background:var(--primary);color:var(--primary-foreground)">
+                <h3 style="margin:0;font-size:18px;font-weight:600;line-height:1.3;text-wrap:balance">准备好发现适合你的色彩了吗？</h3>
+                <a class="btn btn-lg" data-dom-id="cta-upload" href="#" style="margin-top:4px;text-decoration:none;border-radius:999px;height:48px;padding:0 32px;background:var(--background-50);color:var(--primary);font-weight:600;font-size:15px;border:none;box-shadow:var(--shadow-sm)">立即开始</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================== BOTTOM TAB BAR ============================== -->
+    <nav class="fixed bottom-0 left-0 right-0 z-40 flex items-start justify-around" style="background:var(--background-50);border-top:1px solid var(--background-300);padding-top:6px;padding-bottom:calc(2px + env(safe-area-inset-bottom, 0px))" aria-label="Tab navigation">
+
+        <!-- Tab 1: 首页 -->
+        <a class="tab-item" id="tab-index" data-tab-key="index" data-active="true" data-dom-id="tab-index" href="#" aria-label="首页" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--primary);transition:color .18s ease">
+            <i data-lucide="home" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">首页</span>
+        </a>
+
+        <!-- Tab 2: 分析 -->
+        <a class="tab-item" id="tab-upload" data-tab-key="upload" data-dom-id="tab-upload" href="#" aria-label="分析" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="camera" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">分析</span>
+        </a>
+
+        <!-- Tab 3: 报告 -->
+        <a class="tab-item" id="tab-report" data-tab-key="report" data-dom-id="tab-report" href="#" aria-label="报告" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="bar-chart-2" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">报告</span>
+        </a>
+
+        <!-- Tab 4: 推荐 -->
+        <a class="tab-item" id="tab-recommendations" data-tab-key="recommendations" data-dom-id="tab-recommendations" href="#" aria-label="推荐" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="heart" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">推荐</span>
+        </a>
+
+    </nav>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.1/dist/index.global.js"></script>
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+    <style type="text/tailwindcss">
+  
+  @layer base {
+    body { background: #ffffff; color: #0f172a; }
+    td, th { @apply break-words; word-break: break-all; word-break: auto-phrase; }
+    th { @apply whitespace-nowrap; }
+  }
+    </style>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      [data-icon] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        mask-position: center;
+        background-color: currentColor;
+      }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden" style="max-width:100%;background:var(--background);color:var(--foreground)">
+
+    <!-- ============================== STATUS BAR SPACER ============================== -->
+    <div class="h-11 shrink-0" aria-hidden="true" style="background:transparent"></div>
+
+    <!-- ============================== TOP BAR ============================== -->
+    <header class="sticky top-0 z-30 w-full" style="backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:color-mix(in srgb,var(--background-50) 85%,transparent);border-bottom:1px solid var(--background-300)">
+        <div class="flex items-center justify-center" style="height:44px;padding:0 16px">
+            <h1 class="text-center truncate" style="font-size:17px;font-weight:600;letter-spacing:-0.02em;color:var(--text-800)">ToneLab</h1>
+        </div>
+    </header>
+
+    <!-- ============================== MAIN CONTENT AREA ============================== -->
+    <main id="main-content" style="padding-top:0;padding-left:0;padding-right:0;padding-bottom:calc(80px + env(safe-area-inset-bottom, 0px))">
+
+        <!-- ========== 1. HERO BANNER: skin-tone spectrum gradient ========== -->
+        <section style="margin:0;padding:0 16px 32px;background:linear-gradient(180deg, #FDDCBD 0%, #E8D5F0 40%, #B8D4FF 100%);padding-top:32px;padding-bottom:40px">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px">
+                <span style="font-size:36px;font-weight:700;letter-spacing:-0.03em;color:var(--text-800);text-wrap:balance;line-height:1.1">ToneLab</span>
+                <h2 style="margin:0;font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-0.015em;color:var(--text-800);text-wrap:balance">发现你的专属色彩密码</h2>
+                <p style="margin:0;font-size:15px;line-height:1.55;color:var(--text-600)">AI 智能肤色分析，定制美丽方案</p>
+                <a class="btn btn-primary btn-lg" data-dom-id="cta-upload" href="#" style="margin-top:8px;text-decoration:none;border-radius:999px;padding:0 32px;width:100%;max-width:320px">开始分析</a>
+                <p style="margin:4px 0 0;font-size:12px;color:var(--text-500)">12,000+ 用户已完成分析</p>
+            </div>
+        </section>
+
+        <!-- ========== 2. FEATURED SECTION ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    核心功能
+                </h3>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:12px;padding:0 16px">
+                <!-- Feature Card 1 -->
+                <article style="display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:calc(var(--radius)*.6);background:var(--brand-50);color:var(--primary);flex-shrink:0">
+                        <i data-lucide="scan-face" style="width:22px;height:22px"></i>
+                    </div>
+                    <div style="flex:1;min-width:0">
+                        <h4 style="margin:0 0 4px;font-size:16px;font-weight:600;line-height:1.3;color:var(--text-800)">AI 智能分析</h4>
+                        <p style="margin:0;font-size:14px;line-height:1.5;color:var(--text-400)">上传素颜照，深度学习精准识别肤色类型与色调</p>
+                    </div>
+                </article>
+                <!-- Feature Card 2 -->
+                <article style="display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:calc(var(--radius)*.6);background:var(--brand-50);color:var(--primary);flex-shrink:0">
+                        <i data-lucide="palette" style="width:22px;height:22px"></i>
+                    </div>
+                    <div style="flex:1;min-width:0">
+                        <h4 style="margin:0 0 4px;font-size:16px;font-weight:600;line-height:1.3;color:var(--text-800)">个性化推荐</h4>
+                        <p style="margin:0;font-size:14px;line-height:1.5;color:var(--text-400)">化妆品、衣物颜色、水晶配饰，量身定制</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 3. HOW IT WORKS: 3 horizontal steps ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    使用流程
+                </h3>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 16px">
+                <!-- Step 1 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">1</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">上传照片</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">3-5 张素颜照</p>
+                </article>
+                <!-- Step 2 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">2</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">AI 分析</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">深度肤色识别</p>
+                </article>
+                <!-- Step 3 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">3</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">获取方案</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">个性化推荐</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 3.5. KFP-KCI 12-TYPE PIE CHART SECTION (NEW) ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 4px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    KFP-KCI 韩式 12 分型
+                </h3>
+                <p style="margin:0 0 16px;font-size:13px;line-height:1.5;color:var(--text-400);padding-left:11px">点击色型了解详细特征与推荐</p>
+            </div>
+
+            <!-- Donut Chart Container -->
+            <div style="display:flex;flex-direction:column;align-items:center;padding:0 16px">
+
+                <div style="position:relative;width:100%;max-width:280px;aspect-ratio:1/1">
+
+                    <!-- Donut Ring -->
+                    <div style="position:absolute;inset:0;border-radius:50%;background:conic-gradient(
+  var(--chart-1) 0deg 30deg,
+  var(--chart-2) 30deg 60deg,
+  var(--chart-3) 60deg 90deg,
+  var(--chart-4) 90deg 120deg,
+  var(--chart-5) 120deg 150deg,
+  var(--brand-500) 150deg 180deg,
+  var(--brand-600) 180deg 210deg,
+  var(--brand-700) 210deg 240deg,
+  var(--brand-800) 240deg 270deg,
+  var(--state-error) 270deg 300deg,
+  var(--brand-300) 300deg 330deg,
+  var(--brand-900) 330deg 360deg
+)"></div>
+
+                    <!-- Inner Circle (donut hole) -->
+                    <div style="position:absolute;top:20%;left:20%;width:60%;height:60%;border-radius:50%;background:var(--background-50);display:flex;flex-direction:column;align-items:center;justify-content:center">
+                        <span style="font-size:36px;font-weight:700;line-height:1;color:var(--text-800)">12</span>
+                        <span style="font-size:13px;font-weight:500;line-height:1;color:var(--text-400);margin-top:2px">色型</span>
+                    </div>
+
+                    <!-- 12 Clickable Sector Links -->
+                    <!-- Sector 1: 亮春 Bright Spring 0-30deg -->
+                    <a data-dom-id="pie-type-1" href="#" aria-label="亮春 Bright Spring" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(0deg)"></a>
+                    <!-- Sector 2: 暖春 Warm Spring 30-60deg -->
+                    <a data-dom-id="pie-type-2" href="#" aria-label="暖春 Warm Spring" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(30deg)"></a>
+                    <!-- Sector 3: 柔春 Soft Spring 60-90deg -->
+                    <a data-dom-id="pie-type-3" href="#" aria-label="柔春 Soft Spring" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(60deg)"></a>
+                    <!-- Sector 4: 亮夏 Bright Summer 90-120deg -->
+                    <a data-dom-id="pie-type-4" href="#" aria-label="亮夏 Bright Summer" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(90deg)"></a>
+                    <!-- Sector 5: 冷夏 Cool Summer 120-150deg -->
+                    <a data-dom-id="pie-type-5" href="#" aria-label="冷夏 Cool Summer" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(120deg)"></a>
+                    <!-- Sector 6: 柔夏 Soft Summer 150-180deg -->
+                    <a data-dom-id="pie-type-6" href="#" aria-label="柔夏 Soft Summer" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(150deg)"></a>
+                    <!-- Sector 7: 亮秋 Bright Autumn 180-210deg -->
+                    <a data-dom-id="pie-type-7" href="#" aria-label="亮秋 Bright Autumn" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(180deg)"></a>
+                    <!-- Sector 8: 暖秋 Warm Autumn 210-240deg -->
+                    <a data-dom-id="pie-type-8" href="#" aria-label="暖秋 Warm Autumn" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(210deg)"></a>
+                    <!-- Sector 9: 柔秋 Soft Autumn 240-270deg -->
+                    <a data-dom-id="pie-type-9" href="#" aria-label="柔秋 Soft Autumn" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(240deg)"></a>
+                    <!-- Sector 10: 亮冬 Bright Winter 270-300deg -->
+                    <a data-dom-id="pie-type-10" href="#" aria-label="亮冬 Bright Winter" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(270deg)"></a>
+                    <!-- Sector 11: 冷冬 Cool Winter 300-330deg -->
+                    <a data-dom-id="pie-type-11" href="#" aria-label="冷冬 Cool Winter" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(300deg)"></a>
+                    <!-- Sector 12: 深冬 Deep Winter 330-360deg -->
+                    <a data-dom-id="pie-type-12" href="#" aria-label="深冬 Deep Winter" style="position:absolute;top:0;left:50%;width:50%;height:50%;transform-origin:0% 100%;transform:rotate(330deg)"></a>
+
+                </div>
+
+                <!-- Legend: 3-column grid, 4 rows x 3 columns -->
+                <div style="width:100%;max-width:280px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px;margin-top:20px">
+
+                    <!-- Row 1: Spring -->
+                    <a data-dom-id="pie-type-1" href="#" aria-label="亮春 Bright Spring" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-1);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮春</span>
+                    </a>
+                    <a data-dom-id="pie-type-2" href="#" aria-label="暖春 Warm Spring" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-2);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">暖春</span>
+                    </a>
+                    <a data-dom-id="pie-type-3" href="#" aria-label="柔春 Soft Spring" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-3);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">柔春</span>
+                    </a>
+
+                    <!-- Row 2: Summer -->
+                    <a data-dom-id="pie-type-4" href="#" aria-label="亮夏 Bright Summer" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-4);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮夏</span>
+                    </a>
+                    <a data-dom-id="pie-type-5" href="#" aria-label="冷夏 Cool Summer" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--chart-5);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">冷夏</span>
+                    </a>
+                    <a data-dom-id="pie-type-6" href="#" aria-label="柔夏 Soft Summer" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-500);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">柔夏</span>
+                    </a>
+
+                    <!-- Row 3: Autumn -->
+                    <a data-dom-id="pie-type-7" href="#" aria-label="亮秋 Bright Autumn" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-600);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮秋</span>
+                    </a>
+                    <a data-dom-id="pie-type-8" href="#" aria-label="暖秋 Warm Autumn" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-700);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">暖秋</span>
+                    </a>
+                    <a data-dom-id="pie-type-9" href="#" aria-label="柔秋 Soft Autumn" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-800);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">柔秋</span>
+                    </a>
+
+                    <!-- Row 4: Winter -->
+                    <a data-dom-id="pie-type-10" href="#" aria-label="亮冬 Bright Winter" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--state-error);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">亮冬</span>
+                    </a>
+                    <a data-dom-id="pie-type-11" href="#" aria-label="冷冬 Cool Winter" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-300);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">冷冬</span>
+                    </a>
+                    <a data-dom-id="pie-type-12" href="#" aria-label="深冬 Deep Winter" style="display:flex;align-items:center;gap:6px;text-decoration:none">
+                        <span style="display:block;width:12px;height:12px;border-radius:999px;background:var(--brand-900);flex-shrink:0" aria-hidden="true"></span>
+                        <span style="font-size:13px;font-weight:500;line-height:1.2;color:var(--text-700)">深冬</span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 4. CTA BANNER ========== -->
+        <section style="padding:24px 16px 32px">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:28px 20px;border-radius:var(--radius);background:var(--primary);color:var(--primary-foreground)">
+                <h3 style="margin:0;font-size:18px;font-weight:600;line-height:1.3;text-wrap:balance">准备好发现适合你的色彩了吗？</h3>
+                <a class="btn btn-lg" data-dom-id="cta-upload" href="#" style="margin-top:4px;text-decoration:none;border-radius:999px;height:48px;padding:0 32px;background:var(--background-50);color:var(--primary);font-weight:600;font-size:15px;border:none;box-shadow:var(--shadow-sm)">立即开始</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================== BOTTOM TAB BAR ============================== -->
+    <nav class="fixed bottom-0 left-0 right-0 z-40 flex items-start justify-around" style="background:var(--background-50);border-top:1px solid var(--background-300);padding-top:6px;padding-bottom:calc(2px + env(safe-area-inset-bottom, 0px))" aria-label="Tab navigation">
+
+        <!-- Tab 1: 首页 -->
+        <a class="tab-item" id="tab-index" data-tab-key="index" data-active="true" data-dom-id="tab-index" href="#" aria-label="首页" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--primary);transition:color .18s ease">
+            <i data-lucide="home" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">首页</span>
+        </a>
+
+        <!-- Tab 2: 分析 -->
+        <a class="tab-item" id="tab-upload" data-tab-key="upload" data-dom-id="tab-upload" href="#" aria-label="分析" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="camera" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">分析</span>
+        </a>
+
+        <!-- Tab 3: 报告 -->
+        <a class="tab-item" id="tab-report" data-tab-key="report" data-dom-id="tab-report" href="#" aria-label="报告" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="bar-chart-2" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">报告</span>
+        </a>
+
+        <!-- Tab 4: 推荐 -->
+        <a class="tab-item" id="tab-recommendations" data-tab-key="recommendations" data-dom-id="tab-recommendations" href="#" aria-label="推荐" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="heart" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">推荐</span>
+        </a>
+
+    </nav>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.1/dist/index.global.js"></script>
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+    <style type="text/tailwindcss">
+  
+  @layer base {
+    body { background: #ffffff; color: #0f172a; }
+    td, th { @apply break-words; word-break: break-all; word-break: auto-phrase; }
+    th { @apply whitespace-nowrap; }
+  }
+    </style>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      [data-icon] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        mask-position: center;
+        background-color: currentColor;
+      }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden" style="max-width:100%;background:var(--background);color:var(--foreground)">
+
+    <!-- ============================== STATUS BAR SPACER ============================== -->
+    <div class="h-11 shrink-0" aria-hidden="true" style="background:transparent"></div>
+
+    <!-- ============================== TOP BAR ============================== -->
+    <header class="sticky top-0 z-30 w-full" style="backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:color-mix(in srgb,var(--background-50) 85%,transparent);border-bottom:1px solid var(--background-300)">
+        <div class="flex items-center justify-center" style="height:44px;padding:0 16px">
+            <h1 class="text-center truncate" style="font-size:17px;font-weight:600;letter-spacing:-0.02em;color:var(--text-800)">分析报告</h1>
+        </div>
+    </header>
+
+    <!-- ============================== MAIN CONTENT AREA ============================== -->
+    <main id="main-content" style="padding-top:0;padding-left:0;padding-right:0;padding-bottom:calc(80px + env(safe-area-inset-bottom, 0px))">
+
+        <!-- ========== 1. RESULT HEADER: Full-width gradient card ========== -->
+        <section style="margin:0;padding:0 16px 24px;padding-top:20px">
+            <article style="padding:24px 20px;border-radius:var(--radius);background:linear-gradient(135deg, #FFECD2 0%, #F5E6D3 50%, #E8E0E8 100%);display:flex;flex-direction:column;gap:10px">
+                <div style="display:flex;align-items:center;gap:10px">
+                    <span style="display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:color-mix(in srgb, var(--brand-500) 12%, transparent);color:var(--brand-600);font-size:13px;font-weight:600;letter-spacing:0.02em">暖色调 · 春季型</span>
+                </div>
+                <p style="margin:0;font-size:15px;line-height:1.55;color:var(--text-600)">你的肤色偏向暖调，适合温暖明亮的色彩</p>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-400)">分析置信度 <span style="font-family:var(--font-mono);font-weight:600;color:var(--text-500)">96%</span></p>
+            </article>
+        </section>
+
+        <!-- ========== 2. METRICS ROW: Three equal-width metric cards ========== -->
+        <section style="padding:0 16px 24px">
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+                <!-- Metric 1: 明度 -->
+                <article style="padding:16px 12px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+                    <span style="width:10px;height:10px;border-radius:999px;background:#DAA520;flex-shrink:0"></span>
+                    <span style="font-size:12px;color:var(--text-400);font-weight:500">明度</span>
+                    <span style="font-family:var(--font-mono);font-size:16px;font-weight:600;color:var(--text-800)">中等</span>
+                </article>
+                <!-- Metric 2: 色温 -->
+                <article style="padding:16px 12px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+                    <span style="width:10px;height:10px;border-radius:999px;background:#E07A5F;flex-shrink:0"></span>
+                    <span style="font-size:12px;color:var(--text-400);font-weight:500">色温</span>
+                    <span style="font-family:var(--font-mono);font-size:16px;font-weight:600;color:var(--text-800)">暖调</span>
+                </article>
+                <!-- Metric 3: 饱和度 -->
+                <article style="padding:16px 12px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+                    <span style="width:10px;height:10px;border-radius:999px;background:#6B8E6B;flex-shrink:0"></span>
+                    <span style="font-size:12px;color:var(--text-400);font-weight:500">饱和度</span>
+                    <span style="font-family:var(--font-mono);font-size:16px;font-weight:600;color:var(--text-800)">中高</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 3. UNDERTONE ANALYSIS: 色调分析 ========== -->
+        <section style="padding:0 16px 28px">
+            <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                色调分析
+            </h3>
+
+            <!-- Color spectrum bar with position marker -->
+            <article style="padding:20px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm)">
+                <div style="position:relative;padding:12px 0 28px">
+                    <!-- Warm-to-cool gradient bar -->
+                    <div style="width:100%;height:16px;border-radius:8px;background:linear-gradient(to right, #FF6B6B, #E07A5F, #DAA520, #D4A574, #C8B8A0, #A8C4D8, #7BA7CC, #6B8EAE)" aria-label="暖色调到冷色调色谱"></div>
+                    <!-- User position marker -->
+                    <div style="position:absolute;top:6px;left:30%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center">
+                        <div style="width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--text-800);margin-bottom:6px"></div>
+                        <div style="width:6px;height:6px;border-radius:999px;background:var(--text-800);box-shadow:0 0 0 3px var(--background-50)"></div>
+                    </div>
+                    <!-- Labels -->
+                    <div style="display:flex;justify-content:space-between;margin-top:4px">
+                        <span style="font-size:11px;color:var(--text-400)">暖色调</span>
+                        <span style="font-size:11px;color:var(--text-400)">冷色调</span>
+                    </div>
+                </div>
+
+                <!-- Two-column detail -->
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+                    <!-- Left: Warm characteristics -->
+                    <div>
+                        <p style="margin:0 0 10px;font-size:13px;font-weight:600;color:var(--text-700)">暖色调特征</p>
+                        <ul style="margin:0;padding:0 0 0 16px;display:flex;flex-direction:column;gap:6px">
+                            <li style="font-size:13px;line-height:1.5;color:var(--text-500)">肤底带黄/金色</li>
+                            <li style="font-size:13px;line-height:1.5;color:var(--text-500)">金色首饰更衬肤色</li>
+                            <li style="font-size:13px;line-height:1.5;color:var(--text-500)">适合暖色系妆容</li>
+                        </ul>
+                    </div>
+                    <!-- Right: Recommended color swatches -->
+                    <div>
+                        <p style="margin:0 0 10px;font-size:13px;font-weight:600;color:var(--text-700)">推荐色调</p>
+                        <div style="display:flex;flex-wrap:wrap;gap:8px">
+                            <span style="width:32px;height:32px;border-radius:999px;background:#FF6B6B;box-shadow:var(--shadow-xs)" title="coral" aria-label="珊瑚色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#E07A5F;box-shadow:var(--shadow-xs)" title="terracotta" aria-label="赤陶色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#D4A574;box-shadow:var(--shadow-xs)" title="warm beige" aria-label="暖米色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#6B8E6B;box-shadow:var(--shadow-xs)" title="olive" aria-label="橄榄绿"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#FFF8DC;border:1px solid var(--border);box-shadow:var(--shadow-xs)" title="cream" aria-label="奶油色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#DAA520;box-shadow:var(--shadow-xs)" title="golden" aria-label="金色"></span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- ========== 4. SKIN DETAILS: 肌肤特征 ========== -->
+        <section style="padding:0 16px 28px">
+            <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                肌肤特征
+            </h3>
+            <article style="padding:0;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);overflow:hidden">
+                <!-- Data list rows -->
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--border)">
+                    <span style="font-size:14px;color:var(--text-400)">肤色类型</span>
+                    <span style="font-size:14px;font-weight:500;color:var(--text-800)">暖春型 (Warm Spring)</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--border)">
+                    <span style="font-size:14px;color:var(--text-400)">色调倾向</span>
+                    <span style="font-size:14px;font-weight:500;color:var(--text-800)">黄暖调 (Yellow-Warm)</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--border)">
+                    <span style="font-size:14px;color:var(--text-400)">明度等级</span>
+                    <span style="font-family:var(--font-mono);font-size:14px;font-weight:500;color:var(--text-800)">中等 (Medium)</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px">
+                    <span style="font-size:14px;color:var(--text-400)">推荐粉底</span>
+                    <span style="font-size:14px;font-weight:500;color:var(--text-800)">暖调自然色系</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- ========== 5. CTA ========== -->
+        <section style="padding:8px 16px 32px">
+            <a class="btn btn-primary btn-lg" data-dom-id="cta-recommendations" href="#" style="display:flex;align-items:center;justify-content:center;width:100%;text-decoration:none;border-radius:999px;font-size:16px;font-weight:600;padding:0 28px;gap:8px">查看个性推荐</a>
+        </section>
+
+    </main>
+
+    <!-- ============================== BOTTOM TAB BAR ============================== -->
+    <nav class="fixed bottom-0 left-0 right-0 z-40 flex items-start justify-around" style="background:var(--background-50);border-top:1px solid var(--background-300);padding-top:6px;padding-bottom:calc(2px + env(safe-area-inset-bottom, 0px))" aria-label="Tab navigation">
+
+        <!-- Tab 1: 首页 -->
+        <a class="tab-item" id="tab-index" data-tab-key="index" href="index.html" aria-label="首页" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="home" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">首页</span>
+        </a>
+
+        <!-- Tab 2: 分析 -->
+        <a class="tab-item" id="tab-upload" data-tab-key="upload" href="upload.html" aria-label="分析" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="camera" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">分析</span>
+        </a>
+
+        <!-- Tab 3: 报告 (active) -->
+        <a class="tab-item" id="tab-report" data-tab-key="report" data-active="true" href="report.html" aria-label="报告" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--primary);transition:color .18s ease">
+            <i data-lucide="bar-chart-2" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:600;line-height:1">报告</span>
+        </a>
+
+        <!-- Tab 4: 推荐 -->
+        <a class="tab-item" id="tab-recommendations" data-tab-key="recommendations" href="recommendations.html" aria-label="推荐" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="heart" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">推荐</span>
+        </a>
+
+    </nav>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.1/dist/index.global.js"></script>
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+    <style type="text/tailwindcss">
+  
+  @layer base {
+    body { background: #ffffff; color: #0f172a; }
+    td, th { @apply break-words; word-break: break-all; word-break: auto-phrase; }
+    th { @apply whitespace-nowrap; }
+  }
+    </style>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      [data-icon] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        mask-position: center;
+        background-color: currentColor;
+      }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden" style="max-width:100%;background:var(--background);color:var(--foreground)">
+
+    <!-- ============================== STATUS BAR SPACER ============================== -->
+    <div class="h-11 shrink-0" aria-hidden="true" style="background:transparent"></div>
+
+    <!-- ============================== TOP BAR ============================== -->
+    <header class="sticky top-0 z-30 w-full" style="backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:color-mix(in srgb,var(--background-50) 85%,transparent);border-bottom:1px solid var(--background-300)">
+        <div class="flex items-center justify-center" style="height:44px;padding:0 16px">
+            <h1 class="text-center truncate" style="font-size:17px;font-weight:600;letter-spacing:-0.02em;color:var(--text-800)">分析报告</h1>
+        </div>
+    </header>
+
+    <!-- ============================== MAIN CONTENT AREA ============================== -->
+    <main id="main-content" style="padding-top:0;padding-left:0;padding-right:0;padding-bottom:calc(80px + env(safe-area-inset-bottom, 0px))">
+
+        <!-- ========== 1. RESULT HEADER: Full-width gradient card ========== -->
+        <section style="margin:0;padding:0 16px 24px;padding-top:20px">
+            <article style="padding:24px 20px;border-radius:var(--radius);background:linear-gradient(135deg, #FFECD2 0%, #F5E6D3 50%, #E8E0E8 100%);display:flex;flex-direction:column;gap:10px">
+                <div style="display:flex;align-items:center;gap:10px">
+                    <span style="display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;background:color-mix(in srgb, var(--brand-500) 12%, transparent);color:var(--brand-600);font-size:13px;font-weight:600;letter-spacing:0.02em">暖色调 · 春季型</span>
+                </div>
+                <p style="margin:0;font-size:15px;line-height:1.55;color:var(--text-600)">你的肤色偏向暖调，适合温暖明亮的色彩</p>
+                <p style="margin:4px 0 0;font-size:13px;color:var(--text-400)">分析置信度 <span style="font-family:var(--font-mono);font-weight:600;color:var(--text-500)">96%</span></p>
+            </article>
+        </section>
+
+        <!-- ========== 2. METRICS ROW: Three equal-width metric cards ========== -->
+        <section style="padding:0 16px 24px">
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+                <!-- Metric 1: 明度 -->
+                <article style="padding:16px 12px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+                    <span style="width:10px;height:10px;border-radius:999px;background:#DAA520;flex-shrink:0"></span>
+                    <span style="font-size:12px;color:var(--text-400);font-weight:500">明度</span>
+                    <span style="font-family:var(--font-mono);font-size:16px;font-weight:600;color:var(--text-800)">中等</span>
+                </article>
+                <!-- Metric 2: 色温 -->
+                <article style="padding:16px 12px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+                    <span style="width:10px;height:10px;border-radius:999px;background:#E07A5F;flex-shrink:0"></span>
+                    <span style="font-size:12px;color:var(--text-400);font-weight:500">色温</span>
+                    <span style="font-family:var(--font-mono);font-size:16px;font-weight:600;color:var(--text-800)">暖调</span>
+                </article>
+                <!-- Metric 3: 饱和度 -->
+                <article style="padding:16px 12px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+                    <span style="width:10px;height:10px;border-radius:999px;background:#6B8E6B;flex-shrink:0"></span>
+                    <span style="font-size:12px;color:var(--text-400);font-weight:500">饱和度</span>
+                    <span style="font-family:var(--font-mono);font-size:16px;font-weight:600;color:var(--text-800)">中高</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 3. UNDERTONE ANALYSIS: 色调分析 ========== -->
+        <section style="padding:0 16px 28px">
+            <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                色调分析
+            </h3>
+
+            <!-- Color spectrum bar with position marker -->
+            <article style="padding:20px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm)">
+                <div style="position:relative;padding:12px 0 28px">
+                    <!-- Warm-to-cool gradient bar -->
+                    <div style="width:100%;height:16px;border-radius:8px;background:linear-gradient(to right, #FF6B6B, #E07A5F, #DAA520, #D4A574, #C8B8A0, #A8C4D8, #7BA7CC, #6B8EAE)" aria-label="暖色调到冷色调色谱"></div>
+                    <!-- User position marker -->
+                    <div style="position:absolute;top:6px;left:30%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center">
+                        <div style="width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--text-800);margin-bottom:6px"></div>
+                        <div style="width:6px;height:6px;border-radius:999px;background:var(--text-800);box-shadow:0 0 0 3px var(--background-50)"></div>
+                    </div>
+                    <!-- Labels -->
+                    <div style="display:flex;justify-content:space-between;margin-top:4px">
+                        <span style="font-size:11px;color:var(--text-400)">暖色调</span>
+                        <span style="font-size:11px;color:var(--text-400)">冷色调</span>
+                    </div>
+                </div>
+
+                <!-- Two-column detail -->
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+                    <!-- Left: Warm characteristics -->
+                    <div>
+                        <p style="margin:0 0 10px;font-size:13px;font-weight:600;color:var(--text-700)">暖色调特征</p>
+                        <ul style="margin:0;padding:0 0 0 16px;display:flex;flex-direction:column;gap:6px">
+                            <li style="font-size:13px;line-height:1.5;color:var(--text-500)">肤底带黄/金色</li>
+                            <li style="font-size:13px;line-height:1.5;color:var(--text-500)">金色首饰更衬肤色</li>
+                            <li style="font-size:13px;line-height:1.5;color:var(--text-500)">适合暖色系妆容</li>
+                        </ul>
+                    </div>
+                    <!-- Right: Recommended color swatches -->
+                    <div>
+                        <p style="margin:0 0 10px;font-size:13px;font-weight:600;color:var(--text-700)">推荐色调</p>
+                        <div style="display:flex;flex-wrap:wrap;gap:8px">
+                            <span style="width:32px;height:32px;border-radius:999px;background:#FF6B6B;box-shadow:var(--shadow-xs)" title="coral" aria-label="珊瑚色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#E07A5F;box-shadow:var(--shadow-xs)" title="terracotta" aria-label="赤陶色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#D4A574;box-shadow:var(--shadow-xs)" title="warm beige" aria-label="暖米色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#6B8E6B;box-shadow:var(--shadow-xs)" title="olive" aria-label="橄榄绿"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#FFF8DC;border:1px solid var(--border);box-shadow:var(--shadow-xs)" title="cream" aria-label="奶油色"></span>
+                            <span style="width:32px;height:32px;border-radius:999px;background:#DAA520;box-shadow:var(--shadow-xs)" title="golden" aria-label="金色"></span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- ========== 4. SKIN DETAILS: 肌肤特征 ========== -->
+        <section style="padding:0 16px 28px">
+            <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                肌肤特征
+            </h3>
+            <article style="padding:0;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-sm);overflow:hidden">
+                <!-- Data list rows -->
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--border)">
+                    <span style="font-size:14px;color:var(--text-400)">肤色类型</span>
+                    <span style="font-size:14px;font-weight:500;color:var(--text-800)">暖春型 (Warm Spring)</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--border)">
+                    <span style="font-size:14px;color:var(--text-400)">色调倾向</span>
+                    <span style="font-size:14px;font-weight:500;color:var(--text-800)">黄暖调 (Yellow-Warm)</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--border)">
+                    <span style="font-size:14px;color:var(--text-400)">明度等级</span>
+                    <span style="font-family:var(--font-mono);font-size:14px;font-weight:500;color:var(--text-800)">中等 (Medium)</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 20px">
+                    <span style="font-size:14px;color:var(--text-400)">推荐粉底</span>
+                    <span style="font-size:14px;font-weight:500;color:var(--text-800)">暖调自然色系</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- ========== 5. CTA ========== -->
+        <section style="padding:8px 16px 32px">
+            <a class="btn btn-primary btn-lg" data-dom-id="cta-recommendations" href="#" style="display:flex;align-items:center;justify-content:center;width:100%;text-decoration:none;border-radius:999px;font-size:16px;font-weight:600;padding:0 28px;gap:8px">查看个性推荐</a>
+        </section>
+
+    </main>
+
+    <!-- ============================== BOTTOM TAB BAR ============================== -->
+    <nav class="fixed bottom-0 left-0 right-0 z-40 flex items-start justify-around" style="background:var(--background-50);border-top:1px solid var(--background-300);padding-top:6px;padding-bottom:calc(2px + env(safe-area-inset-bottom, 0px))" aria-label="Tab navigation">
+
+        <!-- Tab 1: 首页 -->
+        <a class="tab-item" id="tab-index" data-tab-key="index" href="index.html" aria-label="首页" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="home" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">首页</span>
+        </a>
+
+        <!-- Tab 2: 分析 -->
+        <a class="tab-item" id="tab-upload" data-tab-key="upload" href="upload.html" aria-label="分析" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="camera" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">分析</span>
+        </a>
+
+        <!-- Tab 3: 报告 (active) -->
+        <a class="tab-item" id="tab-report" data-tab-key="report" data-active="true" href="report.html" aria-label="报告" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--primary);transition:color .18s ease">
+            <i data-lucide="bar-chart-2" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:600;line-height:1">报告</span>
+        </a>
+
+        <!-- Tab 4: 推荐 -->
+        <a class="tab-item" id="tab-recommendations" data-tab-key="recommendations" href="recommendations.html" aria-label="推荐" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="heart" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">推荐</span>
+        </a>
+
+    </nav>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.1/dist/index.global.js"></script>
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+    <style type="text/tailwindcss">
+  
+  @layer base {
+    body { background: #ffffff; color: #0f172a; }
+    td, th { @apply break-words; word-break: break-all; word-break: auto-phrase; }
+    th { @apply whitespace-nowrap; }
+  }
+    </style>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      [data-icon] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        mask-position: center;
+        background-color: currentColor;
+      }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden" style="max-width:100%;background:var(--background);color:var(--foreground)">
+
+    <!-- ============================== STATUS BAR SPACER ============================== -->
+    <div class="h-11 shrink-0" aria-hidden="true" style="background:transparent"></div>
+
+    <!-- ============================== TOP BAR ============================== -->
+    <header class="sticky top-0 z-30 w-full" style="backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:color-mix(in srgb,var(--background-50) 85%,transparent);border-bottom:1px solid var(--background-300)">
+        <div class="flex items-center justify-center" style="height:44px;padding:0 16px">
+            <h1 class="text-center truncate" style="font-size:17px;font-weight:600;letter-spacing:-0.02em;color:var(--text-800)">ToneLab</h1>
+        </div>
+    </header>
+
+    <!-- ============================== MAIN CONTENT AREA ============================== -->
+    <main id="main-content" style="padding-top:0;padding-left:0;padding-right:0;padding-bottom:calc(80px + env(safe-area-inset-bottom, 0px))">
+
+        <!-- ========== 1. HERO BANNER: skin-tone spectrum gradient ========== -->
+        <section style="margin:0;padding:0 16px 32px;background:linear-gradient(180deg, #FDDCBD 0%, #E8D5F0 40%, #B8D4FF 100%);padding-top:32px;padding-bottom:40px">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px">
+                <span style="font-size:36px;font-weight:700;letter-spacing:-0.03em;color:var(--text-800);text-wrap:balance;line-height:1.1">ToneLab</span>
+                <h2 style="margin:0;font-size:22px;font-weight:600;line-height:1.2;letter-spacing:-0.015em;color:var(--text-800);text-wrap:balance">发现你的专属色彩密码</h2>
+                <p style="margin:0;font-size:15px;line-height:1.55;color:var(--text-600)">AI 智能肤色分析，定制美丽方案</p>
+                <a class="btn btn-primary btn-lg" data-dom-id="cta-upload" href="#" style="margin-top:8px;text-decoration:none;border-radius:999px;padding:0 32px;width:100%;max-width:320px">开始分析</a>
+                <p style="margin:4px 0 0;font-size:12px;color:var(--text-500)">12,000+ 用户已完成分析</p>
+            </div>
+        </section>
+
+        <!-- ========== 2. FEATURED SECTION ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    核心功能
+                </h3>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:12px;padding:0 16px">
+                <!-- Feature Card 1 -->
+                <article style="display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:calc(var(--radius)*.6);background:var(--brand-50);color:var(--primary);flex-shrink:0">
+                        <i data-lucide="scan-face" style="width:22px;height:22px"></i>
+                    </div>
+                    <div style="flex:1;min-width:0">
+                        <h4 style="margin:0 0 4px;font-size:16px;font-weight:600;line-height:1.3;color:var(--text-800)">AI 智能分析</h4>
+                        <p style="margin:0;font-size:14px;line-height:1.5;color:var(--text-400)">上传素颜照，深度学习精准识别肤色类型与色调</p>
+                    </div>
+                </article>
+                <!-- Feature Card 2 -->
+                <article style="display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:calc(var(--radius)*.6);background:var(--brand-50);color:var(--primary);flex-shrink:0">
+                        <i data-lucide="palette" style="width:22px;height:22px"></i>
+                    </div>
+                    <div style="flex:1;min-width:0">
+                        <h4 style="margin:0 0 4px;font-size:16px;font-weight:600;line-height:1.3;color:var(--text-800)">个性化推荐</h4>
+                        <p style="margin:0;font-size:14px;line-height:1.5;color:var(--text-400)">化妆品、衣物颜色、水晶配饰，量身定制</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 3. HOW IT WORKS: 3 horizontal steps ========== -->
+        <section style="padding:24px 0 16px">
+            <div style="padding:0 16px">
+                <h3 style="margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.25;color:var(--text-800);display:flex;align-items:center;gap:8px">
+                    <span style="display:block;width:3px;height:20px;border-radius:2px;background:var(--primary);flex-shrink:0" aria-hidden="true"></span>
+                    使用流程
+                </h3>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 16px">
+                <!-- Step 1 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">1</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">上传照片</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">3-5 张素颜照</p>
+                </article>
+                <!-- Step 2 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">2</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">AI 分析</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">深度肤色识别</p>
+                </article>
+                <!-- Step 3 -->
+                <article style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 8px;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);color:var(--card-foreground);box-shadow:var(--shadow-sm)">
+                    <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:var(--primary);color:var(--primary-foreground);font-size:14px;font-weight:700;flex-shrink:0">3</div>
+                    <h4 style="margin:0;font-size:15px;font-weight:600;line-height:1.25;color:var(--text-800)">获取方案</h4>
+                    <p style="margin:0;font-size:12px;line-height:1.5;color:var(--text-400)">个性化推荐</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== 4. CTA BANNER ========== -->
+        <section style="padding:24px 16px 32px">
+            <div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:28px 20px;border-radius:var(--radius);background:var(--primary);color:var(--primary-foreground)">
+                <h3 style="margin:0;font-size:18px;font-weight:600;line-height:1.3;text-wrap:balance">准备好发现适合你的色彩了吗？</h3>
+                <a class="btn btn-lg" data-dom-id="cta-upload" href="#" style="margin-top:4px;text-decoration:none;border-radius:999px;height:48px;padding:0 32px;background:var(--background-50);color:var(--primary);font-weight:600;font-size:15px;border:none;box-shadow:var(--shadow-sm)">立即开始</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================== BOTTOM TAB BAR ============================== -->
+    <nav class="fixed bottom-0 left-0 right-0 z-40 flex items-start justify-around" style="background:var(--background-50);border-top:1px solid var(--background-300);padding-top:6px;padding-bottom:calc(2px + env(safe-area-inset-bottom, 0px))" aria-label="Tab navigation">
+
+        <!-- Tab 1: 首页 (active) -->
+        <a class="tab-item" id="tab-index" data-tab-key="index" data-active="true" href="index.html" aria-label="首页" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--primary);transition:color .18s ease">
+            <i data-lucide="home" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:600;line-height:1">首页</span>
+        </a>
+
+        <!-- Tab 2: 分析 -->
+        <a class="tab-item" id="tab-upload" data-tab-key="upload" href="upload.html" aria-label="分析" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="camera" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">分析</span>
+        </a>
+
+        <!-- Tab 3: 报告 -->
+        <a class="tab-item" id="tab-report" data-tab-key="report" href="report.html" aria-label="报告" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="bar-chart-2" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">报告</span>
+        </a>
+
+        <!-- Tab 4: 推荐 -->
+        <a class="tab-item" id="tab-recommendations" data-tab-key="recommendations" href="recommendations.html" aria-label="推荐" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:44px;text-decoration:none;color:var(--text-400);transition:color .18s ease">
+            <i data-lucide="heart" style="width:22px;height:22px"></i>
+            <span style="font-size:10px;font-weight:500;line-height:1">推荐</span>
+        </a>
+
+    </nav>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
+
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.1/dist/index.global.js"></script>
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js"></script>
+    <style type="text/tailwindcss">
+  
+  @layer base {
+    body { background: #ffffff; color: #0f172a; }
+    td, th { @apply break-words; word-break: break-all; word-break: auto-phrase; }
+    th { @apply whitespace-nowrap; }
+  }
+    </style>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      [data-icon] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        mask-position: center;
+        background-color: currentColor;
+      }
+    </style>
+</head>
+<body class="min-h-screen font-sans antialiased">
+    <main>
+    </main>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
